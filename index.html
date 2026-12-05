@@ -738,6 +738,11 @@ body.menu-open .mobile-nav{opacity:1;visibility:visible;transform:none}
 }
 /* model gallery + lightbox */
 .model.has-gallery{cursor:pointer}
+/* slot colour follows the photo background: white slot = white, black slot = black */
+.model--white .model__img{background:#FFFFFF}
+.model--black .model__img{background:#0B0B0C}
+.model--white .model__count{color:#0B0B0C;background:rgba(255,255,255,.72);border-color:rgba(11,11,12,.18)}
+.model--black .model__count{color:var(--cream);background:rgba(11,11,12,.5);border-color:rgba(243,239,231,.22)}
 .model__img .cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .model__img .cover--hover{opacity:0;z-index:2;transition:opacity .4s var(--ease)}
 .model:hover .model__img .cover--hover{opacity:1}
@@ -1260,14 +1265,13 @@ p,.lead{text-wrap:pretty}
 
     <div class="models-grid">
       <!-- MODEL CARD - swap the .frame for <img> and edit name / params -->
-      <article class="model has-gallery reveal" tabindex="0" role="button" aria-label="Selena - open gallery">
+      <article class="model model--white has-gallery reveal" tabindex="0" role="button" aria-label="Taina - open gallery">
         <div class="model__img">
-          <img class="cover" src="Selena/S1.jpg" alt="Selena" loading="lazy">
-          <img class="cover cover--hover" src="Selena/S2.jpg" alt="Selena" loading="lazy">
-          <img class="gx" src="Selena/S3.jpg" alt="Selena" loading="lazy" hidden>
-          <img class="gx" src="Selena/S4.jpg" alt="Selena" loading="lazy" hidden>1 / 4</span>
+          <img class="cover" src="Taina/T01.jpg" alt="Taina" loading="lazy">
+          <img class="cover cover--hover" src="Taina/T02.jpg" alt="Taina" loading="lazy">
+          <span class="model__count">1 / 2</span>
         </div>
-        <div class="model__bar"><span class="model__name">Selena</span><span class="model__id">Model 1</span></div>
+        <div class="model__bar"><span class="model__name">Taina</span><span class="model__id">Model 1</span></div>
         <dl class="model__meta">
           <div><dt>Age</dt><dd>25</dd></div>
           <div><dt>Height</dt><dd>178 cm</dd></div>
@@ -1275,13 +1279,11 @@ p,.lead{text-wrap:pretty}
         </dl>
       </article>
 
-      <article class="model has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Yuki - open gallery">
+      <article class="model model--black has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Yuki - open gallery">
         <div class="model__img">
           <img class="cover" src="Yuki/Y01.jpg" alt="Yuki" loading="lazy">
           <img class="cover cover--hover" src="Yuki/Y02.jpg" alt="Yuki" loading="lazy">
-          <img class="gx" src="Yuki/Y03.jpg" alt="Yuki" loading="lazy" hidden>
-          <img class="gx" src="Yuki/Y04.jpg" alt="Yuki" loading="lazy" hidden>
-          <span class="model__count">1 / 4</span>
+          <span class="model__count">1 / 2</span>
         </div>
         <div class="model__bar"><span class="model__name">Yuki</span><span class="model__id">Model 2</span></div>
         <dl class="model__meta">
@@ -1291,63 +1293,27 @@ p,.lead{text-wrap:pretty}
         </dl>
       </article>
 
-      <article class="model has-gallery reveal" data-delay="2" tabindex="0" role="button" aria-label="Mina - open gallery">
+      <article class="model model--white has-gallery reveal" data-delay="2" tabindex="0" role="button" aria-label="Ronie - open gallery">
         <div class="model__img">
-          <img class="cover" src="Mina/M1.jpg" alt="Mina" loading="lazy">
-          <img class="cover cover--hover" src="Mina/M2.jpg" alt="Mina" loading="lazy">
-          <img class="gx" src="Mina/M3.jpg" alt="Mina" loading="lazy" hidden>
-          <img class="gx" src="Mina/M4.jpg" alt="Mina" loading="lazy" hidden>
-          <span class="model__count">1 / 4</span>
+          <img class="cover" src="Ronie/R01.jpg" alt="Ronie" loading="lazy">
+          <img class="cover cover--hover" src="Ronie/R02.jpg" alt="Ronie" loading="lazy">
+          <span class="model__count">1 / 2</span>
         </div>
-        <div class="model__bar"><span class="model__name">Mina</span><span class="model__id">Model 3</span></div>
+        <div class="model__bar"><span class="model__name">Ronie</span><span class="model__id">Model 3</span></div>
         <dl class="model__meta">
-          <div><dt>Age</dt><dd>20</dd></div>
-          <div><dt>Height</dt><dd>180 cm</dd></div>
-          <div><dt>Origin</dt><dd>France</dd></div>
+          <div><dt>Age</dt><dd>24</dd></div>
+          <div><dt>Height</dt><dd>177 cm</dd></div>
+          <div><dt>Origin</dt><dd>UK</dd></div>
         </dl>
       </article>
 
-      <article class="model has-gallery reveal" data-delay="3" tabindex="0" role="button" aria-label="Kai - open gallery">
-        <div class="model__img">
-          <img class="cover" src="Kai%20%3A%20Korean%20%3A%20Pink%3A%20Brown/K1.jpg" alt="Kai" loading="lazy">
-          <img class="cover cover--hover" src="Kai%20%3A%20Korean%20%3A%20Pink%3A%20Brown/K2.jpg" alt="Kai" loading="lazy">
-          <img class="gx" src="Kai%20%3A%20Korean%20%3A%20Pink%3A%20Brown/K3.jpg" alt="Kai" loading="lazy" hidden>
-          <img class="gx" src="Kai%20%3A%20Korean%20%3A%20Pink%3A%20Brown/K4.jpg" alt="Kai" loading="lazy" hidden>
-          <span class="model__count">1 / 4</span>
-        </div>
-        <div class="model__bar"><span class="model__name">Kai</span><span class="model__id">Model 4</span></div>
-        <dl class="model__meta">
-          <div><dt>Age</dt><dd>23</dd></div>
-          <div><dt>Height</dt><dd>181 cm</dd></div>
-          <div><dt>Origin</dt><dd>Japan</dd></div>
-        </dl>
-      </article>
-
-      <article class="model has-gallery reveal" data-delay="4" tabindex="0" role="button" aria-label="Elli - open gallery">
-        <div class="model__img">
-          <img class="cover" src="Elli/Elli1.jpg" alt="Elli" loading="lazy">
-          <img class="cover cover--hover" src="Elli/Elli2.jpg" alt="Elli" loading="lazy">
-          <img class="gx" src="Elli/Elli3.jpg" alt="Elli" loading="lazy" hidden>
-          <img class="gx" src="Elli/Elli4.jpg" alt="Elli" loading="lazy" hidden>
-          <span class="model__count">1 / 4</span>
-        </div>
-        <div class="model__bar"><span class="model__name">Elli</span><span class="model__id">Model 5</span></div>
-        <dl class="model__meta">
-          <div><dt>Age</dt><dd>26</dd></div>
-          <div><dt>Height</dt><dd>183 cm</dd></div>
-          <div><dt>Origin</dt><dd>Ethiopia</dd></div>
-        </dl>
-      </article>
-
-      <article class="model has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Roslanda - open gallery">
+      <article class="model model--black has-gallery reveal" data-delay="3" tabindex="0" role="button" aria-label="Roslanda - open gallery">
         <div class="model__img">
           <img class="cover" src="Roslanda/Ros1.jpg" alt="Roslanda" loading="lazy">
           <img class="cover cover--hover" src="Roslanda/Ros2.jpg" alt="Roslanda" loading="lazy">
-          <img class="gx" src="Roslanda/Ros3.jpg" alt="Roslanda" loading="lazy" hidden>
-          <img class="gx" src="Roslanda/Ros4.jpg" alt="Roslanda" loading="lazy" hidden>
-          <span class="model__count">1 / 4</span>
+          <span class="model__count">1 / 2</span>
         </div>
-        <div class="model__bar"><span class="model__name">Roslanda</span><span class="model__id">Model 6</span></div>
+        <div class="model__bar"><span class="model__name">Roslanda</span><span class="model__id">Model 4</span></div>
         <dl class="model__meta">
           <div><dt>Age</dt><dd>22</dd></div>
           <div><dt>Height</dt><dd>179 cm</dd></div>
@@ -1355,15 +1321,27 @@ p,.lead{text-wrap:pretty}
         </dl>
       </article>
 
-      <article class="model has-gallery reveal" data-delay="2" tabindex="0" role="button" aria-label="Svan - open gallery">
+      <article class="model model--white has-gallery reveal" tabindex="0" role="button" aria-label="Elli - open gallery">
         <div class="model__img">
-          <img class="cover" src="Sv1.jpg" alt="Svan" loading="lazy">
-          <img class="cover cover--hover" src="Sv2.jpg" alt="Svan" loading="lazy">
-          <img class="gx" src="Sv3.jpg" alt="Svan" loading="lazy" hidden>
-          <img class="gx" src="Sv4.jpg" alt="Svan" loading="lazy" hidden>
-          <span class="model__count">1 / 4</span>
+          <img class="cover" src="Elli/Elli1.jpg" alt="Elli" loading="lazy">
+          <img class="cover cover--hover" src="Elli/Elli2.jpg" alt="Elli" loading="lazy">
+          <span class="model__count">1 / 2</span>
         </div>
-        <div class="model__bar"><span class="model__name">Svan</span><span class="model__id">Model 7</span></div>
+        <div class="model__bar"><span class="model__name">Elli</span><span class="model__id">Model 5</span></div>
+        <dl class="model__meta">
+          <div><dt>Age</dt><dd>26</dd></div>
+          <div><dt>Height</dt><dd>183 cm</dd></div>
+          <div><dt>Origin</dt><dd>USA</dd></div>
+        </dl>
+      </article>
+
+      <article class="model model--black has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Svan - open gallery">
+        <div class="model__img">
+          <img class="cover" src="Svan/Sv1.jpg" alt="Svan" loading="lazy">
+          <img class="cover cover--hover" src="Svan/Sv2.jpg" alt="Svan" loading="lazy">
+          <span class="model__count">1 / 2</span>
+        </div>
+        <div class="model__bar"><span class="model__name">Svan</span><span class="model__id">Model 6</span></div>
         <dl class="model__meta">
           <div><dt>Age</dt><dd>28</dd></div>
           <div><dt>Height</dt><dd>190 cm</dd></div>
@@ -1371,28 +1349,31 @@ p,.lead{text-wrap:pretty}
         </dl>
       </article>
 
-      <!-- CUSTOM / PREMIUM - face carousel -->
-      <article class="model model--custom reveal" data-delay="3">
-        <div class="model__img" id="customCarousel">
-          <img class="carousel-img active" src="Models%20for%20site/M01.jpg" alt="Custom face" loading="lazy">
-          <img class="carousel-img" src="Models%20for%20site/M02.jpg" alt="Custom face" loading="lazy">
-          <img class="carousel-img" src="Models%20for%20site/M03.jpg" alt="Custom face" loading="lazy">
-          <img class="carousel-img" src="Models%20for%20site/M04.jpg" alt="Custom face" loading="lazy">
-          <img class="carousel-img" src="Models%20for%20site/M05.jpg" alt="Custom face" loading="lazy">
-          <img class="carousel-img" src="Models%20for%20site/M06.jpg" alt="Custom face" loading="lazy">
-          <img class="carousel-img" src="Models%20for%20site/M07.jpg" alt="Custom face" loading="lazy">
-          <img class="carousel-img" src="Models%20for%20site/M08.jpg" alt="Custom face" loading="lazy">
-          <div class="cc">
-            <span class="tag">Custom</span>
-            <h3>Bespoke Model</h3>
-            <p>Built for your brand</p>
-          </div>
+      <article class="model model--white has-gallery reveal" data-delay="2" tabindex="0" role="button" aria-label="Kai - open gallery">
+        <div class="model__img">
+          <img class="cover" src="Kai/K1.jpg" alt="Kai" loading="lazy">
+          <img class="cover cover--hover" src="Kai/K2.jpg" alt="Kai" loading="lazy">
+          <span class="model__count">1 / 2</span>
         </div>
-        <div class="model__bar"><span class="model__name">On request</span><span class="model__id">Signature</span></div>
+        <div class="model__bar"><span class="model__name">Kai</span><span class="model__id">Model 7</span></div>
         <dl class="model__meta">
-          <div><dt>Build</dt><dd>Bespoke</dd></div>
-          <div><dt>Rights</dt><dd>Exclusive</dd></div>
-          <div><dt>Use</dt><dd>Unlimited</dd></div>
+          <div><dt>Age</dt><dd>23</dd></div>
+          <div><dt>Height</dt><dd>181 cm</dd></div>
+          <div><dt>Origin</dt><dd>Japan</dd></div>
+        </dl>
+      </article>
+
+      <article class="model model--white has-gallery reveal" data-delay="3" tabindex="0" role="button" aria-label="Rebeca - open gallery">
+        <div class="model__img">
+          <img class="cover" src="Rebeca/RB01.jpg" alt="Rebeca" loading="lazy">
+          <img class="cover cover--hover" src="Rebeca/RB02.jpg" alt="Rebeca" loading="lazy">
+          <span class="model__count">1 / 2</span>
+        </div>
+        <div class="model__bar"><span class="model__name">Rebeca</span><span class="model__id">Model 8</span></div>
+        <dl class="model__meta">
+          <div><dt>Age</dt><dd>53</dd></div>
+          <div><dt>Height</dt><dd>180 cm</dd></div>
+          <div><dt>Origin</dt><dd>Italy</dd></div>
         </dl>
       </article>
     </div>
