@@ -739,7 +739,8 @@ body.menu-open .mobile-nav{opacity:1;visibility:visible;transform:none}
 /* model gallery + lightbox */
 .model.has-gallery{cursor:pointer}
 /* slot colour follows the photo background: white slot = white, black slot = black */
-.model--white .model__img{background:#FFFFFF}
+.model--white .model__img{background:var(--cream)}
+.model--white .model__img .cover{mix-blend-mode:multiply}
 .model--black .model__img{background:#0B0B0C}
 .model--white .model__count{color:#0B0B0C;background:rgba(255,255,255,.72);border-color:rgba(11,11,12,.18)}
 .model--black .model__count{color:var(--cream);background:rgba(11,11,12,.5);border-color:rgba(243,239,231,.22)}
@@ -1279,7 +1280,7 @@ p,.lead{text-wrap:pretty}
         </dl>
       </article>
 
-      <article class="model model--black has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Yuki - open gallery">
+      <article class="model model--white has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Yuki - open gallery">
         <div class="model__img">
           <img class="cover" src="Yuki/Y01.jpg" alt="Yuki" loading="lazy">
           <img class="cover cover--hover" src="Yuki/Y02.jpg" alt="Yuki" loading="lazy">
@@ -1307,7 +1308,7 @@ p,.lead{text-wrap:pretty}
         </dl>
       </article>
 
-      <article class="model model--black has-gallery reveal" data-delay="3" tabindex="0" role="button" aria-label="Roslanda - open gallery">
+      <article class="model model--white has-gallery reveal" data-delay="3" tabindex="0" role="button" aria-label="Roslanda - open gallery">
         <div class="model__img">
           <img class="cover" src="Roslanda/Ros1.jpg" alt="Roslanda" loading="lazy">
           <img class="cover cover--hover" src="Roslanda/Ros2.jpg" alt="Roslanda" loading="lazy">
@@ -1335,7 +1336,7 @@ p,.lead{text-wrap:pretty}
         </dl>
       </article>
 
-      <article class="model model--black has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Svan - open gallery">
+      <article class="model model--white has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Svan - open gallery">
         <div class="model__img">
           <img class="cover" src="Svan/Sv1.jpg" alt="Svan" loading="lazy">
           <img class="cover cover--hover" src="Svan/Sv2.jpg" alt="Svan" loading="lazy">
