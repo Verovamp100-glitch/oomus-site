@@ -372,13 +372,15 @@ body.menu-open .mobile-nav{opacity:1;visibility:visible;transform:none}
 /* ============================================================
    reference feed (marquee)
    ============================================================ */
-.feed{background:var(--graphite);padding:clamp(40px,6vw,80px) 0;overflow:hidden}
+.feed{background:var(--cream);padding:clamp(40px,6vw,80px) 0;overflow:hidden}
 .feed__head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:34px}
 .feed__head .eyebrow{display:block}
 .feed__head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-dark)}
 .marquee{display:flex;width:max-content;gap:18px;animation:scrollx 48s linear infinite}
 .feed:hover .marquee{animation-play-state:paused}
 .marquee .frame{width:clamp(220px,26vw,340px);aspect-ratio:3/4;flex:none}
+.feed .frame{background:#EAE4D8}
+.feed .frame::before,.feed .frame::after{display:none}
 @keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* ============================================================
@@ -1215,14 +1217,14 @@ p,.lead{text-wrap:pretty}
 <!-- ============================ REFERENCE FEED ============================ -->
 <section class="feed" aria-label="Editorial frames">
   <div class="marquee">
-    <div class="frame"><img src="Line/1line.jpg" alt="Editorial frame 1" loading="lazy"></div>
-    <div class="frame"><img src="Line/2line.jpg" alt="Editorial frame 2" loading="lazy"></div>
-    <div class="frame"><img src="Line/3line.jpg" alt="Editorial frame 3" loading="lazy"></div>
-    <div class="frame"><img src="Line/4line.jpg" alt="Editorial frame 4" loading="lazy"></div>
-    <div class="frame"><img src="Line/5line.jpg" alt="Editorial frame 5" loading="lazy"></div>
-    <div class="frame"><img src="Line/6line.jpg" alt="Editorial frame 6" loading="lazy"></div>
-    <div class="frame"><img src="Line/7line.jpg" alt="Editorial frame 7" loading="lazy"></div>
-    <div class="frame"><img src="Line/8line.jpg" alt="Editorial frame 8" loading="lazy"></div>
+    <div class="frame"><img src="Line/1line.jpg" alt="Editorial frame 1"></div>
+    <div class="frame"><img src="Line/2line.jpg" alt="Editorial frame 2"></div>
+    <div class="frame"><img src="Line/3line.jpg" alt="Editorial frame 3"></div>
+    <div class="frame"><img src="Line/4line.jpg" alt="Editorial frame 4"></div>
+    <div class="frame"><img src="Line/5line.jpg" alt="Editorial frame 5"></div>
+    <div class="frame"><img src="Line/6line.jpg" alt="Editorial frame 6"></div>
+    <div class="frame"><img src="Line/7line.jpg" alt="Editorial frame 7"></div>
+    <div class="frame"><img src="Line/8line.jpg" alt="Editorial frame 8"></div>
     <div class="frame" aria-hidden="true"><img src="Line/1line.jpg" alt="" loading="lazy"></div>
     <div class="frame" aria-hidden="true"><img src="Line/2line.jpg" alt="" loading="lazy"></div>
     <div class="frame" aria-hidden="true"><img src="Line/3line.jpg" alt="" loading="lazy"></div>
@@ -1269,7 +1271,7 @@ p,.lead{text-wrap:pretty}
       <!-- MODEL CARD - swap the .frame for <img> and edit name / params -->
       <article class="model model--white has-gallery reveal" tabindex="0" role="button" aria-label="Taina - open gallery">
         <div class="model__img">
-          <img class="cover" src="Taina/T01.jpg" alt="Taina" loading="lazy">
+          <img class="cover" src="photos_bg/Taina/T01.jpg" alt="Taina" loading="lazy">
         </div>
         <div class="model__bar"><span class="model__name">Taina</span><span class="model__id">Model 1</span></div>
         <dl class="model__meta">
@@ -1281,7 +1283,7 @@ p,.lead{text-wrap:pretty}
 
       <article class="model model--white has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Athina - open gallery">
         <div class="model__img">
-          <img class="cover" src="Athina/A01.jpg" alt="Athina" loading="lazy">
+          <img class="cover" src="photos_bg/Athina/A01.jpg" alt="Athina" loading="lazy">
         </div>
         <div class="model__bar"><span class="model__name">Athina</span><span class="model__id">Model 2</span></div>
         <dl class="model__meta">
@@ -1293,7 +1295,7 @@ p,.lead{text-wrap:pretty}
 
       <article class="model model--white has-gallery reveal" data-delay="2" tabindex="0" role="button" aria-label="Ronie - open gallery">
         <div class="model__img">
-          <img class="cover" src="Ronie/R01.jpg" alt="Ronie" loading="lazy">
+          <img class="cover" src="photos_bg/Ronie/R01.jpg" alt="Ronie" loading="lazy">
         </div>
         <div class="model__bar"><span class="model__name">Ronie</span><span class="model__id">Model 3</span></div>
         <dl class="model__meta">
@@ -1305,7 +1307,7 @@ p,.lead{text-wrap:pretty}
 
       <article class="model model--white has-gallery reveal" data-delay="3" tabindex="0" role="button" aria-label="Roslanda - open gallery">
         <div class="model__img">
-          <img class="cover" src="Roslanda/Ros1.jpg" alt="Roslanda" loading="lazy">
+          <img class="cover" src="photos_bg/Roslanda/Ros1.jpg" alt="Roslanda" loading="lazy">
         </div>
         <div class="model__bar"><span class="model__name">Roslanda</span><span class="model__id">Model 4</span></div>
         <dl class="model__meta">
@@ -1317,7 +1319,7 @@ p,.lead{text-wrap:pretty}
 
       <article class="model model--white has-gallery reveal" tabindex="0" role="button" aria-label="Elli - open gallery">
         <div class="model__img">
-          <img class="cover" src="Elli/Elli1.jpg" alt="Elli" loading="lazy">
+          <img class="cover" src="photos_bg/Elli/Elli1.jpg" alt="Elli" loading="lazy">
         </div>
         <div class="model__bar"><span class="model__name">Elli</span><span class="model__id">Model 5</span></div>
         <dl class="model__meta">
@@ -1329,7 +1331,7 @@ p,.lead{text-wrap:pretty}
 
       <article class="model model--white has-gallery reveal" data-delay="1" tabindex="0" role="button" aria-label="Svan - open gallery">
         <div class="model__img">
-          <img class="cover" src="Svan/Sv1.jpg" alt="Svan" loading="lazy">
+          <img class="cover" src="photos_bg/Svan/Sv1.jpg" alt="Svan" loading="lazy">
         </div>
         <div class="model__bar"><span class="model__name">Svan</span><span class="model__id">Model 6</span></div>
         <dl class="model__meta">
@@ -1341,7 +1343,7 @@ p,.lead{text-wrap:pretty}
 
       <article class="model model--white has-gallery reveal" data-delay="2" tabindex="0" role="button" aria-label="Ingrid - open gallery">
         <div class="model__img">
-          <img class="cover" src="Ingrid/IN01.jpg" alt="Ingrid" loading="lazy">
+          <img class="cover" src="photos_bg/Ingrid/IN01.jpg" alt="Ingrid" loading="lazy">
         </div>
         <div class="model__bar"><span class="model__name">Ingrid</span><span class="model__id">Model 7</span></div>
         <dl class="model__meta">
@@ -1353,7 +1355,7 @@ p,.lead{text-wrap:pretty}
 
       <article class="model model--white has-gallery reveal" data-delay="3" tabindex="0" role="button" aria-label="Morena - open gallery">
         <div class="model__img">
-          <img class="cover" src="Morena/MR01.jpg" alt="Morena" loading="lazy">
+          <img class="cover" src="photos_bg/Morena/MR01.jpg" alt="Morena" loading="lazy">
         </div>
         <div class="model__bar"><span class="model__name">Morena</span><span class="model__id">Model 8</span></div>
         <dl class="model__meta">
